@@ -1,0 +1,20 @@
+
+name: netmon
+topology:
+  defaults:
+    kind: linux
+    image: frrouting/frr:v8.4.1
+    binds:
+      - daemons:/etc/frr/daemons
+  nodes:
+    r1:
+    r2:
+    r3:
+    r4:
+  links:
+    - endpoints: [r1:eth1, r2:eth1]
+    - endpoints: [r2:eth2, r3:eth1]
+    - endpoints: [r3:eth2, r1:eth2]
+    - endpoints: [r3:eth3, r4:eth1]
+
+

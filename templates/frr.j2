@@ -1,0 +1,20 @@
+interface lo
+ ip address {{ loopback }}/32
+ ip ospf area 0
+{% for i in interfaces %}
+interface {{ i.name }}
+ ip address {{ i.ip }}
+ ip ospf area 0
+ ip ospf network point-to-point
+{% endfor %}
+router ospf
+ ospf router-id {{ loopback }}
+router bgp 65000
+ bgp router-id {{ loopback }}
+{% for n in bgp_neighbors %}
+ neighbor {{ n }} remote-as 65000
+ neighbor {{ n }} update-source lo
+{% endfor %}
+ address-family ipv4 unicast
+  network {{ loopback }}/32
+ exit-address-family

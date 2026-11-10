@@ -1,0 +1,218 @@
+{
+  "name": "netmon",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-6b50617dcc28",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "r1": {
+      "index": "0",
+      "shortname": "r1",
+      "longname": "clab-netmon-r1",
+      "fqdn": "r1.netmon.io",
+      "group": "",
+      "labdir": "/home/prantik/netmon/clab-netmon/r1",
+      "kind": "linux",
+      "image": "frrouting/frr:v8.4.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-6b50617dcc28",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/prantik/netmon/clab-netmon/r1",
+        "clab-node-longname": "clab-netmon-r1",
+        "clab-node-name": "r1",
+        "clab-node-type": "",
+        "clab-owner": "prantik",
+        "clab-topo-file": "/home/prantik/netmon/topology.clab.yml",
+        "containerlab": "netmon"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r2": {
+      "index": "1",
+      "shortname": "r2",
+      "longname": "clab-netmon-r2",
+      "fqdn": "r2.netmon.io",
+      "group": "",
+      "labdir": "/home/prantik/netmon/clab-netmon/r2",
+      "kind": "linux",
+      "image": "frrouting/frr:v8.4.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-6b50617dcc28",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/prantik/netmon/clab-netmon/r2",
+        "clab-node-longname": "clab-netmon-r2",
+        "clab-node-name": "r2",
+        "clab-node-type": "",
+        "clab-owner": "prantik",
+        "clab-topo-file": "/home/prantik/netmon/topology.clab.yml",
+        "containerlab": "netmon"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r3": {
+      "index": "2",
+      "shortname": "r3",
+      "longname": "clab-netmon-r3",
+      "fqdn": "r3.netmon.io",
+      "group": "",
+      "labdir": "/home/prantik/netmon/clab-netmon/r3",
+      "kind": "linux",
+      "image": "frrouting/frr:v8.4.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-6b50617dcc28",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/prantik/netmon/clab-netmon/r3",
+        "clab-node-longname": "clab-netmon-r3",
+        "clab-node-name": "r3",
+        "clab-node-type": "",
+        "clab-owner": "prantik",
+        "clab-topo-file": "/home/prantik/netmon/topology.clab.yml",
+        "containerlab": "netmon"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r4": {
+      "index": "3",
+      "shortname": "r4",
+      "longname": "clab-netmon-r4",
+      "fqdn": "r4.netmon.io",
+      "group": "",
+      "labdir": "/home/prantik/netmon/clab-netmon/r4",
+      "kind": "linux",
+      "image": "frrouting/frr:v8.4.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-6b50617dcc28",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/prantik/netmon/clab-netmon/r4",
+        "clab-node-longname": "clab-netmon-r4",
+        "clab-node-name": "r4",
+        "clab-node-type": "",
+        "clab-owner": "prantik",
+        "clab-topo-file": "/home/prantik/netmon/topology.clab.yml",
+        "containerlab": "netmon"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:6c:04:17",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:ac:5e:76",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:97:a8:b4",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:d8:93:93",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:d6:a3:9d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:a1:4f:b2",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r3",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:1b:23:be",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:fa:26:86",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}
