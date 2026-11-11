@@ -1,3 +1,4 @@
+
 #!/bin/bash
 # Part A: OSPF flaps on the r1-r2 link. BGP should survive via r3.
 for i in 1 2 3 4 5; do
