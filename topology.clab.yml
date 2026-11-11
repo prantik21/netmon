@@ -16,5 +16,3 @@ topology:
     - endpoints: [r2:eth2, r3:eth1]
     - endpoints: [r3:eth2, r1:eth2]
     - endpoints: [r3:eth3, r4:eth1]
-
-

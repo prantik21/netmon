@@ -1,6 +1,3 @@
-
-
-
 bgpd=yes
 ospfd=yes
 ospf6d=no
